@@ -6,18 +6,18 @@
 <title>Nikhil Kumar Thakur · Aspiring Product Manager</title>
 <link rel="artifact-thumbnail" href="og-image.png">
 <meta name="description" content="Introducing Nikhil v1.0: a mechanical engineer, rebuilt for product. PM case studies, clickable prototypes and a GemEdge internship. Open to PM internships and 2027 roles.">
-<!-- Social preview: absolute URLs on the live GitHub Pages address (LinkedIn requires absolute URLs). -->
+<!-- Social preview. After deploying, replace SITE_URL below with your live address (absolute URLs are required by LinkedIn). -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Introducing Nikhil v1.0 · Aspiring Product Manager">
 <meta property="og:description" content="A mechanical engineer, rebuilt for product. User research, PRDs and prototypes you can actually click.">
-<meta property="og:url" content="https://hehe9204.github.io/">
-<meta property="og:image" content="https://hehe9204.github.io/og-image.png">
+<meta property="og:url" content="https://nikhil-thakur.netlify.app/">
+<meta property="og:image" content="https://nikhil-thakur.netlify.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Introducing Nikhil v1.0 · Aspiring Product Manager">
 <meta name="twitter:description" content="A mechanical engineer, rebuilt for product. User research, PRDs and prototypes you can actually click.">
-<meta name="twitter:image" content="https://hehe9204.github.io/og-image.png">
+<meta name="twitter:image" content="https://nikhil-thakur.netlify.app/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -276,6 +276,14 @@ td.num,th.num{text-align:right;white-space:nowrap}
   .word,.reveal{opacity:1;transform:none}
   .bridge-row path{stroke-dashoffset:0}
 }
+/* Bookmark certificate: peeks from the left edge like a bookmark, grows into the full certificate as you scroll, folds back in as you scroll on */
+.bm-backdrop{position:fixed;inset:0;background:rgba(6,6,10,.62);opacity:0;pointer-events:none;z-index:55;will-change:opacity}
+.bm-card{position:fixed;left:0;top:0;width:min(560px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:0 24px 70px rgba(0,0,0,.45);opacity:0;z-index:60;pointer-events:none;will-change:transform,opacity}
+.bm-card .img-wrap{position:relative}
+.bm-card img{width:100%;height:auto;display:block;border-radius:10px;background:#fff}
+.bm-card p{margin:10px 4px 4px;font-size:.9rem;opacity:.85}
+.bm-spine{position:absolute;top:10px;bottom:10px;right:10px;width:72px;border-radius:0 10px 10px 0;background:linear-gradient(180deg,#0b1140,#000520);border-left:3px solid #ff8a1f;display:flex;align-items:center;justify-content:center;opacity:1;will-change:opacity}
+.bm-spine span{writing-mode:vertical-rl;transform:rotate(180deg);color:#ff8a1f;font-size:.72rem;letter-spacing:.32em;font-weight:600;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -423,7 +431,7 @@ td.num,th.num{text-align:right;white-space:nowrap}
 <section class="band" id="gemedge" style="padding-top:0">
   <div class="wrap">
     <span class="tag">In production</span>
-    <div class="role"><h2>Business Analyst Intern, GemEdge</h2><span class="when">Jun 2026 – Jul 2026</span></div>
+    <div class="role"><h2>Business Analyst Intern, GemEdge</h2><span class="when">Jun 2026 – Aug 2026</span></div>
     <div class="exp">
       <div class="card reveal"><h3>Context</h3><p>GemEdge is an AI-powered procurement platform that helps small enterprises find and win opportunities on GeM, the Government e-Marketplace.</p></div>
       <div class="card reveal"><h3>What I did</h3><ul><li>Analysed <strong>300+ GeM opportunities</strong></li><li>Cleaned <strong>1,000+ CRM records</strong></li><li>Mapped client requirements to procurement opportunities to qualify and convert leads</li></ul></div>
@@ -476,7 +484,7 @@ td.num,th.num{text-align:right;white-space:nowrap}
       <div class="entry now reveal"><div class="card"><div class="hd"><span class="v">v1.0</span><strong>Now</strong><span class="kind">Available</span></div><ul><li>Final year at DTU, open to PM internships and 2027 PM roles.</li></ul></div></div>
       <div class="entry reveal"><div class="card"><div class="hd"><span class="v">v0.9</span><strong>PM case studies: 6 consumer apps</strong><span class="when">Nov 2026</span></div><ul><li>Research, discovery, competitive analysis, a Zepto PRD and 2 Lovable prototypes.</li></ul></div></div>
       <div class="entry reveal"><div class="card"><div class="hd"><span class="v">v0.8</span><strong>Retail sales analytics dashboard</strong><span class="when">Jul 2026</span></div><ul><li>Power BI dashboards on 1,000+ retail transactions.</li></ul></div></div>
-      <div class="entry reveal"><div class="card"><div class="hd"><span class="v">v0.7</span><strong>Business Analyst Intern, GemEdge</strong><span class="when">Jun – Jul 2026</span></div><ul><li>300+ GeM opportunities analysed, 1,000+ CRM records cleaned, one lead converted into a client.</li></ul></div></div>
+      <div class="entry reveal"><div class="card"><div class="hd"><span class="v">v0.7</span><strong>Business Analyst Intern, GemEdge</strong><span class="when">Jun – Aug 2026</span></div><ul><li>300+ GeM opportunities analysed, 1,000+ CRM records cleaned, one lead converted into a client.</li></ul></div></div>
       <div class="entry reveal"><div class="card"><div class="hd"><span class="v">v0.1</span><strong>B.Tech Mechanical Engineering, Delhi Technological University</strong><span class="when">2023 – 2027</span></div><ul><li>Where the systematic problem-solving came from.</li></ul></div></div>
       <div class="entry reveal"><div class="card"><div class="hd"><span class="v">v0.0</span><strong>The Mother's International School, Hauz Khas</strong></div><ul><li>Class 12: 87.4% · Class 10 (CBSE): 92.6%</li><li>Delegate, School Model United Nations: researched policy positions and practised structured argument and negotiation.</li></ul></div></div>
       <div class="entry reveal"><div class="card"><div class="hd"><span class="v">award</span><strong>Lala Ram Kishan Memorial Award for Fortitude</strong></div><ul><li>Recognising resilience and initiative.</li></ul></div></div>
@@ -565,7 +573,7 @@ td.num,th.num{text-align:right;white-space:nowrap}
       <div class="ctas"><a class="btn primary" href="https://sitehaul-delivery-pulse.lovable.app" target="_blank" rel="noopener" data-event="prototype_opened" data-proto="arisinfra">Open the live prototype ↗</a><a class="btn" href="https://drive.google.com/drive/folders/1XwNLOZs9GChcah4TpHKMHX36o8IDUV4g?usp=sharing" target="_blank" rel="noopener" data-event="files_opened">Project files ↗</a></div>
       <div class="badges" style="margin-top:22px"><span class="badge">User research</span><span class="badge">PRDs</span><span class="badge">RICE</span><span class="badge">Prototyping</span><span class="badge">KPI definition</span><span class="badge">Usability testing</span><span class="badge">Opportunity sizing</span></div>
     </div></section>
-    <div style="height:55vh"></div>
+    <div style="height:60px"></div>
   </div>
 </div>
 
@@ -731,6 +739,58 @@ td.num,th.num{text-align:right;white-space:nowrap}
     setTimeout(() => e.target.textContent = 'Copy', 2000);
   });
 }
+</script>
+<div class="bm-backdrop" id="bmBackdrop" aria-hidden="true"></div>
+<aside class="bm-card" id="bmCard" aria-label="GemEdge internship certificate">
+  <div class="img-wrap">
+    <img src="gemedge-certificate.jpg" width="1600" height="1131" loading="lazy" alt="GemEdge Certificate of Internship issued to Nikhil Kumar Thakur for the Business Analyst Intern role">
+    <div class="bm-spine" id="bmSpine" aria-hidden="true"><span>CERTIFICATE</span></div>
+  </div>
+  <p><span class="tag">Certificate of internship</span> · GemEdge, Business Analyst Intern</p>
+</aside>
+<script>
+(function(){
+  var sec=document.getElementById('gemedge'), card=document.getElementById('bmCard'), bd=document.getElementById('bmBackdrop'), spine=document.getElementById('bmSpine');
+  if(!sec||!card) return;
+  var PEEK=0.5;                         // card scale when tucked into the bookmark
+  var rotMax=0;                         // no spin (kept at zero)
+  var cur={cx:0,cy:0,s:PEEK,r:0,o:0,b:0,sp:1}, tgt=null, ticking=false;
+  function smooth(x){x=Math.min(1,Math.max(0,x));return x*x*(3-2*x);}
+  function lerp(a,b,t){return a+(b-a)*t;}
+  function compute(){
+    var vw=window.innerWidth, vh=window.innerHeight;
+    var W=card.offsetWidth, H=card.offsetHeight;
+    var bottom=sec.getBoundingClientRect().bottom;
+    // t: 0 when the section's end reaches the lower screen, 1 when it has moved past the top area
+    var t=Math.min(1,Math.max(0,(vh*0.95-bottom)/(vh*0.75)));
+    var e=smooth(t<0.5? t*2 : (1-t)*2);          // growth: 0 = tucked, 1 = full certificate (peaks at mid-scroll)
+    var Sfull=Math.min(1.25,(vw*0.9)/W);
+    rotMax=0;                                    // no spin: the card eases straight out and in
+    var cxPeek=55-W*PEEK/2;                      // only the 55px spine shows at the screen's left edge
+    var cyPeek=vh*0.72;
+    var fadeIn=Math.min(1,t*8);
+    var fadeOut=bottom<0?0:Math.min(1,bottom/(vh*0.12));
+    tgt={cx:lerp(cxPeek,vw/2,e), cy:lerp(cyPeek,vh/2,e), s:lerp(PEEK,Sfull,e), r:rotMax-6*(1-e), o:Math.min(fadeIn,fadeOut), b:0.62*e, sp:1-smooth(e/0.6), W:W, H:H};
+  }
+  function frame(){
+    if(!tgt){ ticking=false; return; }
+    var k=0.14;
+    cur.cx+=(tgt.cx-cur.cx)*k; cur.cy+=(tgt.cy-cur.cy)*k; cur.s+=(tgt.s-cur.s)*k;
+    cur.r+=(tgt.r-cur.r)*k; cur.o+=(tgt.o-cur.o)*k; cur.b+=(tgt.b-cur.b)*k; cur.sp+=(tgt.sp-cur.sp)*k;
+    card.style.transform='translate('+(cur.cx-tgt.W/2)+'px,'+(cur.cy-tgt.H/2)+'px) rotate('+cur.r+'deg) scale('+cur.s+')';
+    card.style.opacity=cur.o;
+    card.style.pointerEvents=(cur.o>0.9 && cur.s>0.9*tgt.s)?'auto':'none';
+    bd.style.opacity=cur.b;
+    spine.style.opacity=cur.sp;
+    var settled=Math.abs(tgt.cx-cur.cx)+Math.abs(tgt.cy-cur.cy)+Math.abs(tgt.s-cur.s)+Math.abs(tgt.r-cur.r)<0.05 && Math.abs(tgt.o-cur.o)<0.01 && Math.abs(tgt.sp-cur.sp)<0.01 && Math.abs(tgt.b-cur.b)<0.01;
+    if(!settled) requestAnimationFrame(frame); else ticking=false;
+  }
+  function onScroll(){ compute(); if(!ticking){ ticking=true; requestAnimationFrame(frame); } }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+  onScroll();
+})();
 </script>
 </body>
 </html>
